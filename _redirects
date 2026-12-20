@@ -1,0 +1,7 @@
+# Legal URL redirects. Old WordPress-era paths are hard-coded in released app
+# versions and store listings; keep them working once aniflexapp.com points here.
+/termsofuse        /terms-of-use/     301
+/termsofuse/       /terms-of-use/     301
+/terms             /terms-of-use/     301
+/privacy           /privacy-policy/   301
+/delete-account    /deleting-account/ 301
